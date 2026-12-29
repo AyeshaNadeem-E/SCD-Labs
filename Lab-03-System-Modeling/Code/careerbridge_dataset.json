@@ -1,0 +1,477 @@
+{
+  "courses": [
+    {
+      "code": "CS101",
+      "title": "Programming Fundamentals",
+      "semester": 1
+    },
+    {
+      "code": "CS102",
+      "title": "Object Oriented Programming",
+      "semester": 2
+    },
+    {
+      "code": "CS201",
+      "title": "Data Structures",
+      "semester": 3
+    },
+    {
+      "code": "CS210",
+      "title": "Database Systems",
+      "semester": 4
+    },
+    {
+      "code": "CS220",
+      "title": "Web Engineering",
+      "semester": 4
+    },
+    {
+      "code": "CS230",
+      "title": "Human Computer Interaction",
+      "semester": 4
+    },
+    {
+      "code": "CS310",
+      "title": "Artificial Intelligence",
+      "semester": 5
+    },
+    {
+      "code": "CS320",
+      "title": "Software Construction",
+      "semester": 5
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "category": "Programming"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming"
+    },
+    {
+      "name": "SQL",
+      "category": "Database"
+    },
+    {
+      "name": "Git",
+      "category": "Tools"
+    },
+    {
+      "name": "HTML/CSS",
+      "category": "Web"
+    },
+    {
+      "name": "React",
+      "category": "Web"
+    },
+    {
+      "name": "Django",
+      "category": "Web"
+    },
+    {
+      "name": "Machine Learning",
+      "category": "AI"
+    },
+    {
+      "name": "Data Analysis",
+      "category": "Data"
+    },
+    {
+      "name": "UI/UX Design",
+      "category": "Design"
+    },
+    {
+      "name": "Testing",
+      "category": "Quality"
+    },
+    {
+      "name": "Figma",
+      "category": "Design"
+    }
+  ],
+  "learning_resources": {
+    "Python": "Complete a beginner Python course",
+    "JavaScript": "Practise JavaScript basics with small projects",
+    "SQL": "Practise joins and queries on a sample database",
+    "Git": "Learn commit, branch and merge",
+    "HTML/CSS": "Build a responsive portfolio page",
+    "React": "Follow the official React tutorial",
+    "Django": "Follow the official Django tutorial and build a small CRUD app",
+    "Data Analysis": "Analyse a public dataset",
+    "UI/UX Design": "Design wireframes for a mobile app"
+  },
+  "companies": [
+    {
+      "company_id": "C001",
+      "name": "TechNova Solutions",
+      "industry": "Software Development",
+      "city": "Karachi",
+      "verified": true
+    },
+    {
+      "company_id": "C002",
+      "name": "DataBridge Analytics",
+      "industry": "Data Analytics",
+      "city": "Lahore",
+      "verified": true
+    },
+    {
+      "company_id": "C003",
+      "name": "PixelCraft Studio",
+      "industry": "Design",
+      "city": "Islamabad",
+      "verified": false
+    }
+  ],
+  "administrators": [
+    {
+      "user_id": "A001",
+      "name": "Usman Tariq",
+      "email": "usman@careerbridge.example",
+      "password": "Admin@2026"
+    }
+  ],
+  "company_users": [
+    {
+      "user_id": "CU001",
+      "name": "Sana Iqbal",
+      "email": "sana@technova.example",
+      "password": "Sana@2026",
+      "company_id": "C001",
+      "job_title": "HR Manager"
+    },
+    {
+      "user_id": "CU002",
+      "name": "Bilal Ahmed",
+      "email": "bilal@databridge.example",
+      "password": "Bilal@2026",
+      "company_id": "C002",
+      "job_title": "Recruiter"
+    },
+    {
+      "user_id": "CU003",
+      "name": "Mariam Shah",
+      "email": "mariam@pixelcraft.example",
+      "password": "Mariam@2026",
+      "company_id": "C003",
+      "job_title": "HR Officer"
+    }
+  ],
+  "mentors": [
+    {
+      "user_id": "M001",
+      "name": "Hamza Qureshi",
+      "email": "hamza@technova.example",
+      "password": "Hamza@2026",
+      "company_id": "C001",
+      "job_title": "Senior Developer",
+      "expertise": [
+        "Python",
+        "Django",
+        "SQL"
+      ],
+      "approved": true
+    },
+    {
+      "user_id": "M002",
+      "name": "Nida Farooq",
+      "email": "nida@databridge.example",
+      "password": "Nida@2026",
+      "company_id": "C002",
+      "job_title": "Data Scientist",
+      "expertise": [
+        "Data Analysis",
+        "Machine Learning"
+      ],
+      "approved": false
+    }
+  ],
+  "students": [
+    {
+      "user_id": "S001",
+      "name": "Ahmed Raza",
+      "email": "ahmed.raza@student.edu.pk",
+      "password": "Ahmed@2026",
+      "profile": {
+        "degree_program": "BS Software Engineering",
+        "semester": 5,
+        "completed_courses": [
+          "CS101",
+          "CS102",
+          "CS201",
+          "CS210"
+        ],
+        "skills": [
+          "Python",
+          "SQL",
+          "Git",
+          "HTML/CSS"
+        ],
+        "projects": [
+          "Library Management System",
+          "Student Portal"
+        ],
+        "interests": [
+          "Backend Development",
+          "Databases"
+        ],
+        "preferred_city": "Karachi",
+        "work_mode": "hybrid"
+      }
+    },
+    {
+      "user_id": "S002",
+      "name": "Hira Siddiqui",
+      "email": "hira@student.edu.pk",
+      "password": "Hira@2026",
+      "profile": {
+        "degree_program": "BS Software Engineering",
+        "semester": 5,
+        "completed_courses": [
+          "CS101",
+          "CS102",
+          "CS201",
+          "CS220"
+        ],
+        "skills": [
+          "JavaScript",
+          "HTML/CSS",
+          "React",
+          "Git"
+        ],
+        "projects": [
+          "Portfolio Website"
+        ],
+        "interests": [
+          "Frontend Development"
+        ],
+        "preferred_city": "Karachi",
+        "work_mode": "remote"
+      }
+    },
+    {
+      "user_id": "S003",
+      "name": "Ali Khan",
+      "email": "ali@student.edu.pk",
+      "password": "AliKhan@2026",
+      "profile": {
+        "degree_program": "BS Software Engineering",
+        "semester": 3,
+        "completed_courses": [
+          "CS101",
+          "CS102"
+        ],
+        "skills": [
+          "Python"
+        ],
+        "projects": [
+          "Calculator"
+        ],
+        "interests": [
+          "Software Testing"
+        ],
+        "preferred_city": "Lahore",
+        "work_mode": "onsite"
+      }
+    },
+    {
+      "user_id": "S004",
+      "name": "Zainab Ahmed",
+      "email": "zainab@student.edu.pk",
+      "password": "Zainab@2026",
+      "profile": {
+        "degree_program": "BS Software Engineering",
+        "semester": 6,
+        "completed_courses": [
+          "CS101",
+          "CS102",
+          "CS201",
+          "CS210",
+          "CS310"
+        ],
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "Data Analysis",
+          "SQL"
+        ],
+        "projects": [
+          "Sales Prediction"
+        ],
+        "interests": [
+          "Data Science"
+        ],
+        "preferred_city": "Lahore",
+        "work_mode": "hybrid"
+      }
+    }
+  ],
+  "opportunities": [
+    {
+      "opp_id": "O001",
+      "title": "Backend Developer Intern",
+      "company_id": "C001",
+      "opp_type": "Internship",
+      "required_courses": [
+        "CS101",
+        "CS210"
+      ],
+      "mandatory_skills": [
+        "Python",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "Django",
+        "Git"
+      ],
+      "min_semester": 4,
+      "location": "Karachi",
+      "work_mode": "hybrid",
+      "duration_months": 3,
+      "stipend": 40000,
+      "positions": 3,
+      "deadline": "2026-12-15"
+    },
+    {
+      "opp_id": "O002",
+      "title": "Frontend Developer Intern",
+      "company_id": "C001",
+      "opp_type": "Internship",
+      "required_courses": [
+        "CS101",
+        "CS220"
+      ],
+      "mandatory_skills": [
+        "JavaScript",
+        "HTML/CSS"
+      ],
+      "preferred_skills": [
+        "React",
+        "Git"
+      ],
+      "min_semester": 5,
+      "location": "Karachi",
+      "work_mode": "remote",
+      "duration_months": 3,
+      "stipend": 35000,
+      "positions": 2,
+      "deadline": "2026-12-20"
+    },
+    {
+      "opp_id": "O003",
+      "title": "Data Analyst Intern",
+      "company_id": "C002",
+      "opp_type": "Internship",
+      "required_courses": [
+        "CS210"
+      ],
+      "mandatory_skills": [
+        "SQL",
+        "Data Analysis"
+      ],
+      "preferred_skills": [
+        "Python"
+      ],
+      "min_semester": 5,
+      "location": "Lahore",
+      "work_mode": "hybrid",
+      "duration_months": 4,
+      "stipend": 30000,
+      "positions": 2,
+      "deadline": "2026-12-10"
+    },
+    {
+      "opp_id": "O004",
+      "title": "Junior Machine Learning Engineer",
+      "company_id": "C002",
+      "opp_type": "Job",
+      "required_courses": [
+        "CS310"
+      ],
+      "mandatory_skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "preferred_skills": [
+        "SQL"
+      ],
+      "min_semester": 6,
+      "location": "Lahore",
+      "work_mode": "onsite",
+      "duration_months": 12,
+      "stipend": 90000,
+      "positions": 1,
+      "deadline": "2026-11-30"
+    },
+    {
+      "opp_id": "O005",
+      "title": "QA Intern",
+      "company_id": "C001",
+      "opp_type": "Internship",
+      "required_courses": [
+        "CS101"
+      ],
+      "mandatory_skills": [
+        "Python"
+      ],
+      "preferred_skills": [
+        "Testing"
+      ],
+      "min_semester": 3,
+      "location": "Karachi",
+      "work_mode": "onsite",
+      "duration_months": 2,
+      "stipend": null,
+      "positions": 2,
+      "deadline": "2026-10-31"
+    },
+    {
+      "opp_id": "O006",
+      "title": "UI Designer Intern",
+      "company_id": "C003",
+      "opp_type": "Internship",
+      "required_courses": [],
+      "mandatory_skills": [
+        "UI/UX Design"
+      ],
+      "preferred_skills": [
+        "Figma"
+      ],
+      "min_semester": 4,
+      "location": "Islamabad",
+      "work_mode": "remote",
+      "duration_months": 3,
+      "stipend": 25000,
+      "positions": 1,
+      "deadline": "2026-12-25"
+    }
+  ],
+  "posts": [
+    {
+      "post_id": "P001",
+      "author_id": "M001",
+      "title": "How to prepare for backend internships",
+      "category": "Career Guidance",
+      "content": "Focus on one language and learn SQL.",
+      "created_on": "2026-11-05"
+    },
+    {
+      "post_id": "P002",
+      "author_id": "CU001",
+      "title": "TechNova internships are open",
+      "category": "Announcement",
+      "content": "Apply before the deadline.",
+      "created_on": "2026-11-05"
+    },
+    {
+      "post_id": "P003",
+      "author_id": "CU002",
+      "title": "Skills for data analysts",
+      "category": "Industry Insight",
+      "content": "SQL and clear reporting matter.",
+      "created_on": "2026-11-05"
+    }
+  ]
+}
